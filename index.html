@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprenda a Programar | Simulados e Mini games</title>
+  <link rel="icon" type="image/png" href="WhatsApp Image 2026-11-21 at 15.30.53.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style-anime.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#hero">&lt;/&gt; APRENDA A PROGRAMAR</a>
+    <a class="l" href="#porque">POR QUE</a>
+    <a class="l" href="#codigo">TESTE</a>
+    <a class="l" href="#trilha">TRILHA</a>
+    <a class="l" href="#simulados">SIMULADOS</a>
+    <a class="l" href="#jogos">MINI GAMES</a>
+  </div>
+  <div id="prog"></div>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="simb" id="simb"></div>
+  <div class="heroGrid">
+    <div>
+      <span class="selo">Sua jornada começa aqui</span>
+      <h1>APRENDA<br>A PROGRAMAR</h1>
+      <p>Role a página, aprenda de verdade e teste seu conhecimento em simulados e mini games. Em poucos minutos você já escreve o seu primeiro código.</p>
+    </div>
+    <svg class="espada" viewBox="0 0 120 420" aria-hidden="true">
+      <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#9ff7de"/><stop offset=".5" stop-color="#e9fff8"/><stop offset="1" stop-color="#3fc9a0"/></linearGradient></defs>
+      <path d="M60 6L74 60 71 275 60 296 49 275 46 60Z" fill="url(#gl)"/><path d="M60 30V270" stroke="#0d6b58" stroke-width="3"/>
+      <path d="M8 286Q60 268 112 286L104 304Q60 292 16 304Z" fill="#2fb88f"/><rect x="55" y="304" width="10" height="70" rx="4" fill="#0d6b58"/><circle cx="60" cy="388" r="14" fill="#2fb88f"/>
+      <text x="60" y="165" text-anchor="middle" font-family="monospace" font-size="26" font-weight="700" fill="#0d6b58">&lt;/&gt;</text>
+    </svg>
+    <div class="agora">
+      <h2>COMECE AGORA</h2>
+      <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span><span>Hardware</span><span>Linux</span></div>
+      <a class="btnR" href="#porque">DESCER E APRENDER</a>
+      <p style="font-size:15px;margin-top:20px;opacity:.85">6 simulados · 60 perguntas · 3 mini games. Tudo grátis, direto no navegador.</p>
+    </div>
+  </div>
+</header>
+
+<!-- MANIFESTO -->
+<section class="escuro centro" style="padding-top:110px">
+  <div class="rasgo" style="--prev:#04100f"></div>
+  <div class="wrap rev">
+    <h2>QUEM PROGRAMA, CRIA</h2>
+    <p class="manif">Todo app, jogo e site que você usa um dia foi escrito por alguém que começou sem saber nada. A diferença entre assistir e construir é aprender a programar.</p>
+    <div class="nums"><div><b>6</b>trilhas</div><div><b>60</b>perguntas</div><div><b>3</b>mini games</div></div>
+  </div>
+</section>
+
+<!-- POR QUE -->
+<section class="perg centro" id="porque">
+  <div class="rasgo" style="--prev:var(--noite2)"></div>
+  <div class="wrap">
+    <h2 class="rev">POR QUE APRENDER A PROGRAMAR?</h2>
+    <p class="sub rev">Programar é a habilidade que mais abre portas hoje. Veja o que você ganha ao começar:</p>
+    <div class="grade rev">
+      <div class="card"><span class="ic">💼</span><h3>CARREIRA</h3><p>Tecnologia é uma das áreas que mais contratam, inclusive para trabalho remoto e para quem está começando.</p></div>
+      <div class="card"><span class="ic">🎨</span><h3>CRIATIVIDADE</h3><p>Sites, jogos, apps, robôs: se você consegue imaginar, consegue construir. O código é a sua tinta.</p></div>
+      <div class="card"><span class="ic">🧩</span><h3>RACIOCÍNIO</h3><p>Programar treina a lógica: dividir um problema grande em passos pequenos, algo útil em qualquer área.</p></div>
+      <div class="card"><span class="ic">🚀</span><h3>AUTONOMIA</h3><p>Em vez de depender de um programa pronto, você cria a ferramenta que resolve o seu problema.</p></div>
+      <div class="card"><span class="ic">💰</span><h3>RENDA EXTRA</h3><p>Dá para fazer freelas, vender sites e automatizar tarefas, mesmo antes de ter um emprego na área.</p></div>
+      <div class="card"><span class="ic">🎮</span><h3>DIVERSÃO</h3><p>Ver o seu código funcionando pela primeira vez é uma sensação viciante. E sim, dá para fazer o seu próprio jogo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAYGROUND -->
+<section class="escuro centro" id="codigo">
+  <div class="rasgo" style="--prev:var(--perg)"></div>
+  <div class="wrap">
+    <h2 class="rev">ESCREVA SEU PRIMEIRO CÓDIGO</h2>
+    <p class="sub rev">Chega de teoria por um minuto. Edite o código abaixo e veja o resultado na hora. Desafio: troque o texto e a cor!</p>
+    <div class="rev">
+      <button class="pgBtn" data-ex="ola">Olá, mundo</button><button class="pgBtn" data-ex="botao">Um botão</button><button class="pgBtn" data-ex="cores">Cores com CSS</button>
+      <div class="pg"><textarea id="editor" spellcheck="false"></textarea><iframe id="previa" sandbox="allow-scripts" title="Resultado"></iframe></div>
+    </div>
+    <p style="margin-top:20px">Parabéns: o que você acabou de mexer é <b>HTML</b>, a base de toda página da internet. Continue descendo para conhecer a trilha completa.</p>
+  </div>
+</section>
+
+<!-- TRILHA -->
+<section class="perg" id="trilha">
+  <div class="rasgo" style="--prev:var(--noite2)"></div>
+  <div class="wrap">
+    <h2 class="centro rev">A TRILHA DO APRENDIZ</h2>
+    <p class="sub centro rev">Seis conhecimentos que formam a base de quem trabalha com tecnologia. Leia, entenda e depois prove o que aprendeu no simulado.</p>
+
+    <div class="passo rev"><div class="emb"><div class="bolinha">&lt;/&gt;</div><small>PASSO 1</small></div><div>
+      <h2>HTML: O ESQUELETO</h2>
+      <p>O HTML organiza o conteúdo da página: títulos, textos, imagens, links e formulários. Usar as tags certas (a chamada <b>semântica</b>) ajuda a acessibilidade e o Google a entender seu site.</p>
+<pre>&lt;h1&gt;Meu site&lt;/h1&gt;
+&lt;p&gt;Olá, mundo!&lt;/p&gt;</pre>
+      <button class="btnR btnC" onclick="abrirSimulado('html')">FAZER SIMULADO</button><span class="tag" data-nota="html"></span></div></div>
+
+    <div class="passo rev"><div class="emb"><div class="bolinha">CSS</div><small>PASSO 2</small></div><div>
+      <h2>CSS: O VISUAL</h2>
+      <p>Se o HTML é o esqueleto, o CSS é a roupa. Ele define cores, fontes, espaçamentos e o layout, inclusive para o site ficar bonito no celular e no computador.</p>
+<pre>h1 { color: teal; border-radius: 12px; }</pre>
+      <button class="btnR btnC" onclick="abrirSimulado('css')">FAZER SIMULADO</button><span class="tag" data-nota="css"></span></div></div>
+
+    <div class="passo rev"><div class="emb"><div class="bolinha">JS</div><small>PASSO 3</small></div><div>
+      <h2>JAVASCRIPT: A VIDA</h2>
+      <p>É a linguagem que faz a página reagir: botões, menus, jogos, quizzes como este. Aqui você aprende variáveis, condições, laços e funções, a lógica que vale para qualquer linguagem.</p>
+<pre>let pontos = 0;
+if (pontos &gt; 5) { console.log("Mandou bem!"); }</pre>
+      <button class="btnR btnC" onclick="abrirSimulado('js')">FAZER SIMULADO</button><button class="btnR btnC" onclick="abrirJogo('patos')">🦆 MINI GAME</button><span class="tag" data-nota="js"></span></div></div>
+
+    <div class="passo rev"><div class="emb"><div class="bolinha">BD</div><small>PASSO 4</small></div><div>
+      <h2>BANCO DE DADOS: A MEMÓRIA</h2>
+      <p>Lojas, escolas e bancos guardam tudo em bancos de dados. Com a linguagem <b>SQL</b> você busca, insere e apaga informações, e as chaves ligam uma tabela à outra.</p>
+<pre>SELECT nome FROM alunos WHERE nota &gt; 7;</pre>
+      <button class="btnR btnC" onclick="abrirSimulado('bd')">FAZER SIMULADO</button><button class="btnR btnC" onclick="abrirJogo('pacman')">👻 MINI GAME</button><span class="tag" data-nota="bd"></span></div></div>
+
+    <div class="passo rev"><div class="emb"><div class="bolinha">HW</div><small>PASSO 5</small></div><div>
+      <h2>HARDWARE: O CORPO</h2>
+      <p>Todo código roda em uma máquina. Conhecer processador, memória RAM, fonte, SSD e placa-mãe ajuda a montar, consertar e escolher o equipamento certo (e ainda economiza dinheiro).</p>
+      <button class="btnR btnC" onclick="abrirSimulado('hw')">FAZER SIMULADO</button><span class="tag" data-nota="hw"></span></div></div>
+
+    <div class="passo rev"><div class="emb"><div class="bolinha">SO</div><small>PASSO 6</small></div><div>
+      <h2>SISTEMAS OPERACIONAIS: O COMANDO</h2>
+      <p>Windows, Linux, Android e iOS controlam o hardware e rodam seus programas. Quem entende de kernel, drivers e terminal resolve problemas sozinho e trabalha melhor com servidores.</p>
+<pre>ls   # lista os arquivos da pasta</pre>
+      <button class="btnR btnC" onclick="abrirSimulado('so')">FAZER SIMULADO</button><button class="btnR btnC" onclick="abrirJogo('monstro')">👹 MINI GAME</button><span class="tag" data-nota="so"></span></div></div>
+  </div>
+</section>
+
+<!-- SIMULADOS -->
+<section class="escuro" id="simulados">
+  <div class="rasgo" style="--prev:var(--perg)"></div>
+  <div class="wrap centro">
+    <h2 class="rev">HORA DE PROVAR O QUE APRENDEU</h2>
+    <p class="sub rev">Cada simulado tem 10 perguntas com 4 opções e só uma certa. Sua melhor nota fica salva neste navegador.</p>
+    <div class="cartoes rev">
+      <div class="cartao"><div class="bolinha">&lt;/&gt;</div><h3>HTML</h3><small data-nota="html"></small><button class="btnR btnC" onclick="abrirSimulado('html')">COMEÇAR</button></div>
+      <div class="cartao"><div class="bolinha">CSS</div><h3>CSS</h3><small data-nota="css"></small><button class="btnR btnC" onclick="abrirSimulado('css')">COMEÇAR</button></div>
+      <div class="cartao"><div class="bolinha">JS</div><h3>JAVASCRIPT</h3><small data-nota="js"></small><button class="btnR btnC" onclick="abrirSimulado('js')">COMEÇAR</button></div>
+      <div class="cartao"><div class="bolinha">BD</div><h3>BANCO DE DADOS</h3><small data-nota="bd"></small><button class="btnR btnC" onclick="abrirSimulado('bd')">COMEÇAR</button></div>
+      <div class="cartao"><div class="bolinha">HW</div><h3>HARDWARE</h3><small data-nota="hw"></small><button class="btnR btnC" onclick="abrirSimulado('hw')">COMEÇAR</button></div>
+      <div class="cartao"><div class="bolinha">SO</div><h3>SIST. OPERACIONAIS</h3><small data-nota="so"></small><button class="btnR btnC" onclick="abrirSimulado('so')">COMEÇAR</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- MINI GAMES -->
+<section class="perg" id="jogos">
+  <div class="rasgo" style="--prev:var(--noite2)"></div>
+  <div class="wrap centro">
+    <h2 class="rev">APRENDA JOGANDO</h2>
+    <p class="sub rev">Prefere diversão? Responda as perguntas dentro de um jogo.</p>
+    <div class="grade rev">
+      <div class="card"><span class="ic">🦆</span><h3>CAÇADA DE PATOS</h3><p>JavaScript. Atire no pato com a resposta certa.</p><br><button class="btnR btnC" onclick="abrirJogo('patos')">JOGAR</button></div>
+      <div class="card"><span class="ic">👹</span><h3>BATALHA CONTRA O MONSTRO</h3><p>Sistemas Operacionais. Suas respostas são ataques.</p><br><button class="btnR btnC" onclick="abrirJogo('monstro')">JOGAR</button></div>
+      <div class="card"><span class="ic">👻</span><h3>PAC-QUIZ</h3><p>Banco de Dados. Coma a resposta certa e fuja dos fantasmas.</p><br><button class="btnR btnC" onclick="abrirJogo('pacman')">JOGAR</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="escuro" id="faq">
+  <div class="rasgo" style="--prev:var(--perg)"></div>
+  <div class="wrap">
+    <h2 class="centro rev">DÚVIDAS DE QUEM VAI COMEÇAR</h2>
+    <div class="rev">
+      <details><summary>Preciso saber matemática avançada?</summary><p>Não. Para começar, basta lógica e o básico: somar, comparar, repetir. A matemática pesada só aparece em áreas específicas, como jogos 3D e inteligência artificial.</p></details>
+      <details><summary>Qual linguagem devo aprender primeiro?</summary><p>Para quem quer criar sites, comece por HTML e CSS e depois JavaScript. É o caminho da trilha acima, e dá resultado visual rápido, o que motiva.</p></details>
+      <details><summary>Preciso de um computador potente?</summary><p>Não. Um computador simples, um editor de texto e o navegador já bastam para começar.</p></details>
+      <details><summary>Quanto tempo leva para aprender?</summary><p>Com 30 a 60 minutos por dia, muita gente faz o primeiro site em poucas semanas. O segredo é constância: pouco todo dia vence muito de vez em quando.</p></details>
+    </div>
+    <p class="centro rev" style="margin-top:40px"><a class="btnR" href="#simulados">COMEÇAR UM SIMULADO</a></p>
+  </div>
+</section>
+
+<footer>Feito para quem quer aprender a programar. Errar faz parte: cada erro é um passo.</footer>
+
+<!-- Janela do quiz e dos jogos -->
+<div id="palco" class="palco">
+  <div class="palco-box">
+    <button class="fechar" onclick="fecharPalco()" aria-label="Fechar">✕</button>
+
+    <div id="jogo">
+      <p id="jogoNome"></p>
+      <div id="jogoArea"></div>
+      <button class="botao" onclick="sairJogo()">Voltar à trilha</button>
+    </div>
+
+    <div id="quiz">
+      <p id="nomeSimulado"></p>
+      <p id="numero">Pergunta 1 de 10</p>
+      <h1 id="pergunta">Pergunta aqui</h1>
+      <button class="opcao" onclick="escolher(0)">A</button>
+      <button class="opcao" onclick="escolher(1)">B</button>
+      <button class="opcao" onclick="escolher(2)">C</button>
+      <button class="opcao" onclick="escolher(3)">D</button>
+      <p id="mensagem"></p>
+      <button id="proxima" class="botao" onclick="proxima()">Próxima</button>
+      <button class="botao" onclick="voltar()">Voltar à trilha</button>
+    </div>
+
+    <div id="fim">
+      <h1>Fim do simulado!</h1>
+      <p id="nota"></p><br><br>
+      <button class="botao" onclick="reiniciar()">Jogar de novo</button>
+      <button class="botao" onclick="voltar()">Voltar à trilha</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="jogos.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
